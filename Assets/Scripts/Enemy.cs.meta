@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 45d72e073d5f5ce49b44dcaf0a93063d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - destroyedVFX: {fileID: 4997619268889970939, guid: d91d16b4d40fe5249a28618fb90a38b1, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
