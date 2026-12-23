@@ -1217,6 +1217,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3291060292944654054, guid: f04242bd68cde1849aca6da1576273bd, type: 3}
+      propertyPath: controlSpeed
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 4216366181501662884, guid: f04242bd68cde1849aca6da1576273bd, type: 3}
       propertyPath: m_Name
       value: Player Rig
