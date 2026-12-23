@@ -106,6 +106,10 @@ PrefabInstance:
       propertyPath: hitPoints
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 2430903075996711191, guid: fd6c321320961ec44a545994b884e925, type: 3}
+      propertyPath: scoreValue
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 3292699039330431201, guid: fd6c321320961ec44a545994b884e925, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
